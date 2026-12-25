@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 240">
+  <rect width="240" height="240" rx="52" fill="#f4f6fb"/>
+  <g transform="translate(120 120) scale(0.9333333333333333) translate(-116 -114)" style="isolation:isolate">
+    <g style="mix-blend-mode:multiply" fill="#ff5c8a"><ellipse cx="44" cy="140" rx="20" ry="38" transform="rotate(-52 47 142)"/></g>
+    <g style="mix-blend-mode:multiply" fill="#35a0ff"><ellipse cx="50" cy="144" rx="20" ry="38" transform="rotate(-52 47 142)"/></g>
+    <ellipse style="mix-blend-mode:multiply" fill="#ffc527" cx="77" cy="68" rx="20" ry="46" transform="rotate(-14 77 68)"/>
+    <ellipse style="mix-blend-mode:multiply" fill="#38bf62" cx="112" cy="55" rx="20" ry="50" transform="rotate(-1 112 55)"/>
+    <ellipse style="mix-blend-mode:multiply" fill="#ff5a3c" cx="146" cy="66" rx="20" ry="46" transform="rotate(11 146 66)"/>
+    <ellipse style="mix-blend-mode:multiply" fill="#8f63f2" cx="176" cy="94" rx="18" ry="38" transform="rotate(25 176 94)"/>
+    <path style="mix-blend-mode:multiply" fill="#2e3a8c" d="M78 112C92 98 146 96 164 116C180 134 176 168 164 190C152 212 104 216 88 198C74 182 58 168 62 144C64 128 70 120 78 112Z"/>
+  </g>
+</svg>

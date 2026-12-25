@@ -1,6 +1,6 @@
 // Keeps the whole site on the device. Filled in by scripts/lib/service-worker-plugin.ts.
-const VERSION = "72af316f2935"
-const FILES = ["assets/View-B9UNcuCM.css","assets/View-BiEMT0mU.js","assets/View-BuKee5PT.css","assets/View-CXovQFKu.js","assets/View-ChEG-3Yj.css","assets/View-DCyY6SMW.js","assets/View-DYrb5e3D.css","assets/View-DhywpJfI.css","assets/View-Dih6PdSU.js","assets/View-rnb673C3.js","assets/bookends-iBYAbenu.js","assets/bricolage-grotesque-latin-wght-normal-CSj8YlpE.woff2","assets/counterweight-BMVnlDOz.js","assets/crease-DExMQ-sq.js","assets/daisy-gRK0Xn6d.js","assets/drag-Bo4oFz0p.js","assets/index-CFMtjqY9.js","assets/index-D6Y9uS5g.css","assets/twofold-xd8JZVAy.js","icon-180.png","icon-192.png","icon-512.png","icon-maskable-512.png","icon.svg","index.html","manifest.webmanifest"]
+const VERSION = "3dcd5ac01674"
+const FILES = ["assets/View-B9UNcuCM.css","assets/View-BuKee5PT.css","assets/View-C4kZmm7c.js","assets/View-ChEG-3Yj.css","assets/View-DYrb5e3D.css","assets/View-D_dJliXt.js","assets/View-DhywpJfI.css","assets/View-DjEAZSyQ.js","assets/View-DkHjxXRs.js","assets/View-q6aoPO4H.js","assets/bookends-iBYAbenu.js","assets/bricolage-grotesque-latin-wght-normal-CSj8YlpE.woff2","assets/counterweight-BMVnlDOz.js","assets/crease-DExMQ-sq.js","assets/daisy-gRK0Xn6d.js","assets/drag-b3TzNCCU.js","assets/index-Dnrl7z0n.js","assets/index-YVRJs8BW.css","assets/twofold-xd8JZVAy.js","icon-180.png","icon-192.png","icon-512.png","icon-maskable-512.png","icon.svg","index.html","manifest.webmanifest"]
 const CACHE = `handful-${VERSION}`
 
 self.addEventListener('install', (event) => {
